@@ -5,7 +5,7 @@ Should provide access to more datasets in EnergyFlow, and make future integratio
 easier.
 '''
 
-def load(dataset, num_samples, cache_dir=None, **options):
+def load(dataset, num_samples, cache_dir, **options):
     '''
     Delegate dataset loading to ParticleLoader.
     '''
