@@ -14,5 +14,6 @@ from . import mod
 from . import qg_jets
 from . import qg_nsubs
 from . import zjets_delphes
+from . import particleloader_integration
 
-__all__ = ['mod', 'qg_jets', 'qg_nsubs', 'zjets_delphes']
+__all__ = ['mod', 'qg_jets', 'qg_nsubs', 'zjets_delphes', 'particleloader_integration']
