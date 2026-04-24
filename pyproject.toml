@@ -84,6 +84,7 @@ all = [
     "igraph",
     "scikit-learn",
     "tensorflow >= 2.5.0",
+    "particleloader @ git+https://github.com/rikab/ParticleLoader.git",
 ]
 archs = [
     "scikit-learn",
