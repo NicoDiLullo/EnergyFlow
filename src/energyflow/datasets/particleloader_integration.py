@@ -1,7 +1,7 @@
 '''
 A new bridge function to integrate ParticleLoader with EnergyFlow.
 
-Should provide access to more datasets in EnergyFlow, and make future integrations 
+This should provide access to more datasets in EnergyFlow, and make future integrations 
 easier.
 '''
 
